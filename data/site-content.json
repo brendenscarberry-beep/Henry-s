@@ -1,0 +1,25 @@
+{
+  "companyName": "Henry's Heating & Cooling",
+  "phone": "(740) 304-7903",
+  "email": "henrysheatingandcooling@gmail.com",
+  "serviceArea": "Central Ohio",
+  "heroHeadline": "Your Comfort is Our Priority.",
+  "posts": [
+    {
+      "id": "commercial-or-residential",
+      "title": "Residential or Commercial? We can do it all!",
+      "date": "Oct 20, 2024",
+      "tag": "Commercial & Residential",
+      "image": "assets/commercial-rooftop.jpg",
+      "excerpt": "This client gave us a call to have their system looked at. We were able to get it cooling again in no time!"
+    },
+    {
+      "id": "tech-saves-thousands",
+      "title": "Tech Saves Customer Thousands of Dollars!",
+      "date": "Aug 15, 2024",
+      "tag": "Repair vs. Replace",
+      "image": "assets/residential-condenser.jpg",
+      "excerpt": "A previous company had stated this customer needed a whole unit replacement. We cleaned the outdoor condenser coil, handled a few small maintenance items, and got the customer's unit running like new!"
+    }
+  ]
+}

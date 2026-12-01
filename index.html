@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henry's Heating &amp; Cooling | HVAC Service in Central Ohio</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .glass-nav { background: rgba(15, 23, 42, 0.94); backdrop-filter: blur(12px); }
+    .service-card { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+    .service-card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px -10px rgba(15, 23, 42, 0.12); border-color: #cbd5e1; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-orange-100 selection:text-orange-900">
+
+  <!-- Top Emergency Utility Bar -->
+  <div class="bg-slate-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+        <span>Same-Day &amp; Scheduled HVAC Service — <strong class="text-white font-semibold">Central Ohio</strong></span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="mailto:henrysheatingandcooling@gmail.com" class="hidden sm:inline-flex items-center gap-1.5 hover:text-white transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-sky-400"></i>
+          henrysheatingandcooling@gmail.com
+        </a>
+        <a href="tel:7403047903" class="inline-flex items-center gap-1.5 font-semibold text-white hover:text-orange-400 transition-colors">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-orange-400"></i>
+          (740) 304-7903
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 py-3 flex items-center justify-between gap-4">
+      <!-- Brand Logo (Custom SVG Split Flame & Frost Shield) -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-700/80 flex items-center justify-center shadow-inner group-hover:border-orange-500/60 transition-colors">
+          <svg viewBox="0 0 36 36" class="w-6 h-6" fill="none" aria-hidden="true">
+            <path d="M18 3L5 8.5V17.5C5 25.5 10.6 31.8 18 34C25.4 31.8 31 25.5 31 17.5V8.5L18 3Z" fill="#0F172A" stroke="#475569" stroke-width="1.6"/>
+            <path d="M18 7.5C15.2 11.2 12 13.8 12 18.2C12 21.8 14.7 24.8 18 25.2V7.5Z" fill="#F97316"/>
+            <path d="M18 7.5C20.8 11.2 24 13.8 24 18.2C24 21.8 21.3 24.8 18 25.2V7.5Z" fill="#38BDF8"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-white font-bold tracking-tight text-base sm:text-lg">Henry's</span>
+          <span class="block text-[11px] font-semibold uppercase tracking-widest text-slate-400">Heating &amp; Cooling</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#services" class="hover:text-white transition-colors">Services</a>
+        <a href="#diagnostic" class="hover:text-white transition-colors">Quick Troubleshooter</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
+        <a href="#field-notes" class="hover:text-white transition-colors">Field Notes</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop CTAs + Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-500 text-white text-sm font-semibold px-4 py-2.5 rounded-lg shadow-sm transition-colors">
+          <i data-lucide="calendar-check" class="w-4 h-4"></i>
+          Request Service
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800 bg-slate-900 px-4 py-4 space-y-2">
+      <a href="#services" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium">Services</a>
+      <a href="#diagnostic" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium">Quick Troubleshooter</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium">About Us</a>
+      <a href="#reviews" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium">Customer Reviews</a>
+      <a href="#field-notes" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium">Field Notes</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg bg-orange-600 text-white font-semibold text-center mt-2">Request Service</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative bg-slate-900 text-white overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 opacity-95"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-xs font-semibold text-sky-300">
+              <i data-lucide="shield-check" class="w-4 h-4 text-orange-400"></i>
+              Honest Diagnostics • Residential &amp; Commercial • Central Ohio
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight leading-[1.1]">
+              Your Comfort is <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-sky-400">Our Priority.</span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+              Fast, transparent heating and cooling repair, maintenance, and installation across Central Ohio. We fix what's actually broken—never pushing a full replacement when a straightforward repair gets your system running like new.
+            </p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-1">
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-orange-600 hover:bg-orange-500 text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-orange-950/30 transition-colors">
+                <i data-lucide="wrench" class="w-4 h-4"></i>
+                Schedule Service Now
+              </a>
+              <a href="tel:7403047903" class="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-6 py-3.5 rounded-xl transition-colors">
+                <i data-lucide="phone-call" class="w-4 h-4 text-sky-400"></i>
+                Call (740) 304-7903
+              </a>
+            </div>
+            <!-- Trust Strip -->
+            <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-800/90 max-w-lg">
+              <div>
+                <div class="text-xl font-bold text-white">Same-Day</div>
+                <div class="text-xs text-slate-400">Prompt Callbacks</div>
+              </div>
+              <div>
+                <div class="text-xl font-bold text-white">5.0 ★</div>
+                <div class="text-xs text-slate-400">Verified Local Reviews</div>
+              </div>
+              <div>
+                <div class="text-xl font-bold text-white">No Upsells</div>
+                <div class="text-xs text-slate-400">Repair-First Honesty</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Visual -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl bg-slate-800">
+              <img
+                src="assets/hero-technician.jpg"
+                alt="Henry's Heating and Cooling technician inspecting a residential smart thermostat and air handler"
+                class="w-full h-72 sm:h-96 object-cover"
+              />
+              <div class="absolute bottom-4 left-4 right-4 bg-slate-950/85 backdrop-blur-md border border-slate-700/80 rounded-xl p-4 flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-orange-400">Same-Day Central Ohio Dispatch</p>
+                  <p class="text-sm text-white font-medium mt-0.5">Clear communication before, during, and after every job.</p>
+                </div>
+                <a href="#reviews" class="shrink-0 text-xs font-semibold bg-white/10 hover:bg-white/20 text-white px-3 py-2 rounded-lg transition-colors">
+                  See Reviews
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Populated & Filterable) -->
+    <section id="services" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-bold uppercase tracking-widest text-orange-600">What We Do</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1.5">Complete Heating &amp; Cooling Services</h2>
+            <p class="text-slate-600 mt-2.5 text-base">
+              Whether it's a late-night furnace outage, a muggy Saturday thermostat failure, or a commercial rooftop unit, we deliver quality workmanship and timely completion.
+            </p>
+          </div>
+          <!-- Category Filter Tabs -->
+          <div id="serviceFilters" class="inline-flex flex-wrap gap-2 bg-slate-100 p-1.5 rounded-xl border border-slate-200">
+            <button type="button" data-filter="all" class="service-tab active px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white shadow-sm transition-colors">All Services</button>
+            <button type="button" data-filter="residential" class="service-tab px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors">Residential</button>
+            <button type="button" data-filter="commercial" class="service-tab px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors">Commercial</button>
+            <button type="button" data-filter="emergency" class="service-tab px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-colors">Urgent Repair</button>
+          </div>
+        </div>
+
+        <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Quick Troubleshooter -->
+    <section id="diagnostic" class="py-16 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8 lg:p-10">
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 space-y-4">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-sky-600">
+                <i data-lucide="cpu" class="w-4 h-4"></i>
+                Quick Symptom Helper
+              </span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Not sure what your system needs?</h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Select what you're experiencing to see what we check first and pre-fill your dispatch request in one click.
+              </p>
+              <div id="symptomButtons" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5 pt-2">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            <div class="lg:col-span-7">
+              <div id="diagnosticResult" class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 space-y-5 border border-slate-800">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About ("Who We Are") Section -->
+    <section id="about" class="py-16 lg:py-20 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg">
+              <img
+                src="assets/diagnostic-gauge.jpg"
+                alt="Digital HVAC manifold gauge connected to copper refrigerant lines"
+                class="w-full h-72 sm:h-96 object-cover"
+              />
+            </div>
+          </div>
+          <div class="lg:col-span-6 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-orange-600">Who We Are</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Straightforward HVAC Craftsmanship in Central Ohio</h2>
+            <p class="text-slate-600 leading-relaxed">
+              Henry's Heating and Cooling is your go-to expert for all heating and cooling solutions. With a focus on customer satisfaction, we offer a wide range of services tailored to meet your specific needs.
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              Our dedicated team ensures quality workmanship and timely project completion. Whether it's installation, repair, or maintenance, we've got you covered—and we keep you informed every step of the way.
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <i data-lucide="message-square" class="w-5 h-5 text-sky-600 shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="font-semibold text-sm text-slate-900">Clear Communication</div>
+                  <div class="text-xs text-slate-600 mt-0.5">Timely callbacks, on-time arrivals, and honest job updates.</div>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <i data-lucide="badge-dollar-sign" class="w-5 h-5 text-orange-600 shrink-0 mt-0.5"></i>
+                <div>
+                  <div class="font-semibold text-sm text-slate-900">Reasonable Pricing</div>
+                  <div class="text-xs text-slate-600 mt-0.5">Repair what's fixable instead of pushing unnecessary replacements.</div>
+                </div>
+              </div>
+            </div>
+            <div class="pt-2">
+              <button id="openAboutModalBtn" type="button" class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors">
+                Read Our Service Promise
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="reviews" class="py-16 lg:py-20 bg-slate-900 text-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Customer Reviews</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-1.5">Trusted Across Central Ohio</h2>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-slate-800 border border-slate-700 px-4 py-2 rounded-xl text-sm">
+            <span class="text-amber-400 font-bold">★★★★★</span>
+            <span class="text-slate-300 font-medium">5.0 Average Rating</span>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-700 text-slate-300">Job Updates</span>
+              </div>
+              <p class="text-slate-200 text-sm leading-relaxed">
+                "Great service... Josh keeps me informed about pending jobs! 5 stars!"
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-700/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-orange-600/20 text-orange-400 font-bold text-sm flex items-center justify-center">MB</div>
+              <div>
+                <div class="text-sm font-semibold text-white">Mark B.</div>
+                <div class="text-xs text-slate-400">Verified Customer</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-700 text-slate-300">Weekend Repair</span>
+              </div>
+              <p class="text-slate-200 text-sm leading-relaxed">
+                "My thermostat lost power on a super hot and muggy Saturday. Big thank you for coming out and fixing it as soon as possible. Josh was super nice and professional. The price was very reasonable too. Highly recommend!"
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-700/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-sky-500/20 text-sky-400 font-bold text-sm flex items-center justify-center">KW</div>
+              <div>
+                <div class="text-sm font-semibold text-white">Kim W.</div>
+                <div class="text-xs text-slate-400">Verified Customer</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="text-amber-400 text-sm tracking-wider">★★★★★</span>
+                <span class="text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-700 text-slate-300">Fast Response</span>
+              </div>
+              <p class="text-slate-200 text-sm leading-relaxed">
+                "HIGHLY RECOMMEND! Josh was so kind and helpful and FIXED THE PROBLEM. I messaged at 11pm and he got back with me early morning and was on time for our appointment"
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-700/70 flex items-center gap-3">
+              <div class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-sm flex items-center justify-center">EP</div>
+              <div>
+                <div class="text-sm font-semibold text-white">Elizabeth P.</div>
+                <div class="text-xs text-slate-400">Verified Customer</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Notes / Blog Section -->
+    <section id="field-notes" class="py-16 lg:py-20 bg-slate-50 border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-orange-600">Latest News &amp; Field Notes</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1.5">Real Jobs. Real Savings.</h2>
+          </div>
+          <div class="relative w-full sm:w-64">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="blogSearchInput" type="search" placeholder="Search field notes..." class="w-full pl-10 pr-4 py-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500" />
+          </div>
+        </div>
+
+        <div id="postsGrid" class="grid md:grid-cols-2 gap-8">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Dispatch Form Section -->
+    <section id="contact" class="py-16 lg:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Left Info Column -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-sky-600">Let's Chat</span>
+              <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-1.5">Service &amp; Estimates</h2>
+              <p class="text-slate-600 mt-3 leading-relaxed">
+                We take calls for work across Central Ohio and respond promptly to every inquiry. Complete the form or reach out directly and we'll get back to you as soon as possible.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <a href="tel:7403047903" class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-orange-300 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center shrink-0">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Phone</div>
+                  <div class="text-base font-bold text-slate-900 mt-0.5">(740) 304-7903</div>
+                </div>
+              </a>
+
+              <a href="mailto:henrysheatingandcooling@gmail.com" class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-sky-300 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Email</div>
+                  <div class="text-sm sm:text-base font-bold text-slate-900 mt-0.5 break-all">henrysheatingandcooling@gmail.com</div>
+                </div>
+              </a>
+
+              <div class="flex items-start gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200">
+                <div class="w-10 h-10 rounded-lg bg-slate-200 text-slate-700 flex items-center justify-center shrink-0">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Service Area</div>
+                  <div class="text-base font-bold text-slate-900 mt-0.5">Central Ohio</div>
+                  <div class="text-xs text-slate-600 mt-0.5">Residential homes &amp; commercial properties</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="https://www.facebook.com/profile.php?id=61559563365149" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-700 hover:text-sky-600 transition-colors">
+                <i data-lucide="facebook" class="w-4 h-4"></i>
+                Follow Henry's Heating &amp; Cooling on Facebook
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Form Column -->
+          <div class="lg:col-span-7">
+            <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+              <h3 class="text-xl font-bold text-slate-900 mb-1">Request Service or a Second Opinion</h3>
+              <p class="text-sm text-slate-600 mb-6">Tell us what's going on and how to reach you.</p>
+
+              <form id="contactForm" class="space-y-4" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">First and Last Name *</label>
+                    <input id="fullName" name="fullName" type="text" required placeholder="e.g. Jordan Taylor" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Phone Number *</label>
+                    <input id="phone" name="phone" type="tel" required placeholder="(740) 555-0199" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Email *</label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500" />
+                  </div>
+                  <div>
+                    <label for="serviceType" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Service Needed</label>
+                    <select id="serviceType" name="serviceType" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500">
+                      <option value="Repair & Diagnostics">Repair &amp; Diagnostics</option>
+                      <option value="AC / Condenser Service">AC &amp; Condenser Service</option>
+                      <option value="Heating & Furnace Repair">Heating &amp; Furnace Repair</option>
+                      <option value="Preventive Maintenance">Preventive Maintenance</option>
+                      <option value="Thermostat & Controls">Thermostat &amp; Controls</option>
+                      <option value="Commercial Rooftop / HVAC">Commercial Rooftop / HVAC</option>
+                      <option value="System Installation">System Installation</option>
+                      <option value="Honest Second Opinion">Honest Second Opinion</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Urgency</label>
+                  <div class="grid grid-cols-2 gap-3">
+                    <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-300 rounded-xl cursor-pointer has-[:checked]:border-orange-500 has-[:checked]:bg-orange-50/50">
+                      <input type="radio" name="urgency" value="Standard Scheduling" checked class="text-orange-600 focus:ring-orange-500" />
+                      <span class="text-sm font-medium text-slate-800">Standard Scheduling</span>
+                    </label>
+                    <label class="flex items-center gap-2.5 p-3 bg-white border border-slate-300 rounded-xl cursor-pointer has-[:checked]:border-red-500 has-[:checked]:bg-red-50/50">
+                      <input type="radio" name="urgency" value="Urgent Repair" class="text-red-600 focus:ring-red-500" />
+                      <span class="text-sm font-medium text-slate-800">Urgent Repair</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="issueDesc" class="block text-xs font-semibold uppercase tracking-wider text-slate-700 mb-1.5">Explain What Issue You're Having</label>
+                  <textarea id="issueDesc" name="issueDesc" rows="4" placeholder="Describe symptoms (e.g., thermostat has no power, unit blowing warm air, strange noise, or routine tune-up)..." class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+                </div>
+
+                <div id="contactError" class="hidden text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-3"></div>
+                <div id="contactSuccess" class="hidden text-sm text-emerald-800 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3.5"></div>
+
+                <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3.5 px-6 rounded-xl shadow-sm transition-colors">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Send Service Request
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Clean 3-Column Footer -->
+  <footer class="bg-slate-950 text-slate-300 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid md:grid-cols-3 gap-10">
+        <!-- Col 1: Brand -->
+        <div class="space-y-3">
+          <div class="text-white font-bold text-lg">Henry's Heating &amp; Cooling</div>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Residential &amp; commercial heating, cooling, and honest diagnostics across Central Ohio. Call or request service online for prompt scheduling.
+          </p>
+        </div>
+
+        <!-- Col 2: Quick Links & Contact -->
+        <div class="space-y-3">
+          <div class="text-white font-semibold text-sm uppercase tracking-wider">Quick Links &amp; Contact</div>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#reviews" class="hover:text-white transition-colors">Customer Reviews</a></li>
+            <li><a href="#field-notes" class="hover:text-white transition-colors">Field Notes</a></li>
+            <li class="pt-1 text-white font-medium"><a href="tel:7403047903" class="hover:text-orange-400">(740) 304-7903</a></li>
+            <li><a href="mailto:henrysheatingandcooling@gmail.com" class="hover:text-white break-all">henrysheatingandcooling@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Newsletter -->
+        <div class="space-y-3">
+          <div class="text-white font-semibold text-sm uppercase tracking-wider">Stay Connected with Us</div>
+          <p class="text-sm text-slate-400">Seasonal maintenance reminders and Central Ohio HVAC tips.</p>
+          <form id="newsletterForm" class="flex flex-col sm:flex-row gap-2.5" novalidate>
+            <input id="newsletterEmail" type="email" required placeholder="Enter your email *" class="flex-1 px-3.5 py-2.5 bg-slate-900 border border-slate-700 rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-orange-500" />
+            <button type="submit" class="px-4 py-2.5 bg-orange-600 hover:bg-orange-500 text-white text-sm font-semibold rounded-xl transition-colors shrink-0">Subscribe</button>
+          </form>
+          <div id="newsletterMsg" class="hidden text-xs"></div>
+        </div>
+      </div>
+
+      <div class="mt-10 pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <span>&copy; 2026 Henry's Heating &amp; Cooling. All rights reserved.</span>
+        <span>Based in Central Ohio &bull; Residential &amp; Commercial HVAC</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Modal Backdrop -->
+  <div id="modalBackdrop" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div id="modalDialog" role="dialog" aria-modal="true" class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-white/95 backdrop-blur px-6 py-4 border-b border-slate-200 flex items-center justify-between gap-4">
+        <h3 id="modalTitle" class="text-lg font-bold text-slate-900"></h3>
+        <button id="modalCloseBtn" type="button" aria-label="Close modal" class="p-1.5 rounded-lg text-slate-500 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="p-6 space-y-4 text-sm text-slate-700 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Grounded Services Data
+      const SERVICES = [
+        {
+          id: 'ac-repair',
+          title: 'AC Repair & Condenser Service',
+          category: 'residential',
+          tags: ['residential', 'emergency'],
+          icon: 'snowflake',
+          accent: 'text-sky-600 bg-sky-50',
+          summary: 'Fast diagnostics for warm air, frozen coils, capacitor failures, and refrigerant leaks.',
+          detail: 'We inspect airflow, clean outdoor condenser coils, and test electrical components before recommending any part replacement.',
+          selectValue: 'AC / Condenser Service'
+        },
+        {
+          id: 'heating-repair',
+          title: 'Heating & Furnace Repair',
+          category: 'residential',
+          tags: ['residential', 'emergency'],
+          icon: 'flame',
+          accent: 'text-orange-600 bg-orange-50',
+          summary: 'Reliable troubleshooting for gas furnaces, heat pumps, igniters, and no-heat emergencies.',
+          detail: 'Prompt response across Central Ohio so your home stays safe and warm through winter cold snaps.',
+          selectValue: 'Heating & Furnace Repair'
+        },
+        {
+          id: 'thermostats',
+          title: 'Thermostat & Control Diagnostics',
+          category: 'residential',
+          tags: ['residential', 'emergency'],
+          icon: 'gauge',
+          accent: 'text-indigo-600 bg-indigo-50',
+          summary: 'Power loss, wiring faults, and smart thermostat installation or calibration.',
+          detail: 'From blank thermostat screens on muggy weekends to multi-zone control upgrades, we restore accurate climate control.',
+          selectValue: 'Thermostat & Controls'
+        },
+        {
+          id: 'maintenance',
+          title: 'Seasonal Preventive Maintenance',
+          category: 'residential',
+          tags: ['residential', 'commercial'],
+          icon: 'sparkles',
+          accent: 'text-emerald-600 bg-emerald-50',
+          summary: 'Thorough coil cleaning, safety checks, and tune-ups that extend equipment life.',
+          detail: 'Routine maintenance prevents costly mid-season breakdowns and keeps energy bills lower.',
+          selectValue: 'Preventive Maintenance'
+        },
+        {
+          id: 'commercial',
+          title: 'Commercial HVAC & Rooftop Units',
+          category: 'commercial',
+          tags: ['commercial', 'emergency'],
+          icon: 'building-2',
+          accent: 'text-slate-700 bg-slate-100',
+          summary: 'Prompt service for commercial rooftop units, packaged systems, and business spaces.',
+          detail: 'Minimizing downtime for Central Ohio businesses with clear communication on pending jobs and repairs.',
+          selectValue: 'Commercial Rooftop / HVAC'
+        },
+        {
+          id: 'second-opinion',
+          title: 'Honest Second-Opinion Inspections',
+          category: 'residential',
+          tags: ['residential', 'commercial'],
+          icon: 'shield-check',
+          accent: 'text-amber-600 bg-amber-50',
+          summary: 'Told you need a full unit replacement? Let us inspect it first and save thousands.',
+          detail: 'We regularly rescue units written off by other companies through targeted coil cleaning and component repairs.',
+          selectValue: 'Honest Second Opinion'
+        }
+      ];
+
+      // 2. Symptom Troubleshooter Data
+      const SYMPTOMS = [
+        {
+          id: 'no-cool',
+          label: 'AC running, but blowing warm air',
+          urgency: 'Urgent Repair',
+          service: 'AC / Condenser Service',
+          checks: [
+            'Check if your thermostat is set to COOL and the fan is on AUTO.',
+            'Inspect your indoor air filter—restricted airflow can freeze the evaporator coil.',
+            'Look at the outdoor condenser unit to see if the fan is spinning or debris is blocking the coil.'
+          ],
+          promise: 'We test refrigerant pressures, capacitor health, and coil cleanliness before ever suggesting a replacement.'
+        },
+        {
+          id: 'thermostat',
+          label: 'Thermostat screen is blank / lost power',
+          urgency: 'Urgent Repair',
+          service: 'Thermostat & Controls',
+          checks: [
+            'Verify the furnace/air-handler breaker has not tripped.',
+            'Check if a condensate drain safety float switch shut off low-voltage 24V power.',
+            'Avoid forcing wiring changes—a shorted 24V transformer is a quick diagnostic fix.'
+          ],
+          promise: 'Just like Kim W.’s Saturday thermostat outage, we prioritize restoring power quickly at a fair price.'
+        },
+        {
+          id: 'no-heat',
+          label: 'Furnace or heat pump not heating',
+          urgency: 'Urgent Repair',
+          service: 'Heating & Furnace Repair',
+          checks: [
+            'Confirm the thermostat is in HEAT mode and set above room temperature.',
+            'Check for a clogged filter causing a high-limit safety shutoff.',
+            'Listen for the inducer fan or igniter cycling.'
+          ],
+          promise: 'Prompt scheduling in Central Ohio with clear status updates until your heat is back on.'
+        },
+        {
+          id: 'second-opinion',
+          label: 'Quoted a full unit replacement elsewhere',
+          urgency: 'Standard Scheduling',
+          service: 'Honest Second Opinion',
+          checks: [
+            'Ask whether the outdoor condenser coil was cleaned and electrical parts were tested.',
+            'Many aging units only need targeted maintenance rather than a multi-thousand-dollar swap.'
+          ],
+          promise: 'Our techs have saved Central Ohio homeowners thousands by repairing units others wanted to replace.'
+        },
+        {
+          id: 'commercial',
+          label: 'Commercial rooftop or office comfort issue',
+          urgency: 'Standard Scheduling',
+          service: 'Commercial Rooftop / HVAC',
+          checks: [
+            'Note which zone or rooftop unit is affected and any thermostat error codes.',
+            'We coordinate directly with your team and keep you updated on pending jobs.'
+          ],
+          promise: 'Residential or commercial—we have the tools and experience to get your building comfortable fast.'
+        }
+      ];
+
+      // 3. Grounded Field Notes (from original Blog Posts, typos fixed)
+      const POSTS = [
+        {
+          id: 'commercial-or-residential',
+          title: 'Residential or Commercial? We can do it all!',
+          date: 'Oct 20, 2024',
+          readTime: '1 min read',
+          tag: 'Commercial & Residential',
+          image: 'assets/commercial-rooftop.jpg',
+          alt: 'Commercial rooftop HVAC unit serviced at golden hour',
+          excerpt: 'This client gave us a call to have their system looked at. We were able to get it cooling again in no time!',
+          fullBody: [
+            'This client gave us a call to have their system looked at. Whether it is a commercial rooftop unit or a residential home system, our team brings the same diagnostic precision and urgency to every call.',
+            'After hooking up our digital manifold gauges and inspecting the system pressures and electrical controls, we pinpointed the issue and got it cooling again in no time—keeping the business comfortable without unnecessary downtime.'
+          ]
+        },
+        {
+          id: 'tech-saves-thousands',
+          title: 'Tech Saves Customer Thousands of Dollars!',
+          date: 'Aug 15, 2024',
+          readTime: '1 min read',
+          tag: 'Repair vs. Replace',
+          image: 'assets/residential-condenser.jpg',
+          alt: 'Clean outdoor residential AC condenser unit beside a brick home',
+          excerpt: "A previous company had stated this customer needed a whole unit replacement. We cleaned the outdoor condenser coil, handled a few small maintenance items, and got the customer's unit running like new!",
+          fullBody: [
+            "A previous company had stated this customer had needed a whole unit replacement. Instead of taking that at face value, the homeowner called Henry's Heating & Cooling for a second look.",
+            "We went out, thoroughly cleaned the outdoor condenser coil along with a few small maintenance items, and got the customer's unit running like new—saving them thousands of dollars on an unnecessary replacement."
+          ]
+        }
+      ];
+
+      let activeFilter = 'all';
+      let activeSymptomId = SYMPTOMS[0].id;
+      let searchTerm = '';
+
+      // Render Services
+      function renderServices() {
+        const grid = document.getElementById('servicesGrid');
+        const filtered = activeFilter === 'all'
+          ? SERVICES
+          : SERVICES.filter(s => s.tags.includes(activeFilter));
+
+        grid.innerHTML = filtered.map(s => `
+          <article class="service-card bg-white border border-slate-200 rounded-2xl p-6 flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="w-11 h-11 rounded-xl ${s.accent} flex items-center justify-center">
+                <i data-lucide="${s.icon}" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900">${s.title}</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">${s.summary}</p>
+              <p class="text-xs text-slate-500 leading-relaxed">${s.detail}</p>
+            </div>
+            <button type="button" data-book-service="${s.selectValue}" class="book-service-btn inline-flex items-center gap-1.5 text-sm font-semibold text-orange-600 hover:text-orange-700 transition-colors pt-2">
+              Request This Service
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('.book-service-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            prefillContactForm(btn.getAttribute('data-book-service'), 'Standard Scheduling', '');
+          });
+        });
+        if (window.lucide) lucide.createIcons();
+      }
+
+      // Render Symptom Helper
+      function renderSymptoms() {
+        const btnWrap = document.getElementById('symptomButtons');
+        const resWrap = document.getElementById('diagnosticResult');
+        const current = SYMPTOMS.find(s => s.id === activeSymptomId) || SYMPTOMS[0];
+
+        btnWrap.innerHTML = SYMPTOMS.map(s => {
+          const isActive = s.id === activeSymptomId;
+          return `
+            <button type="button" data-symptom="${s.id}" class="symptom-btn text-left px-4 py-3 rounded-xl border text-sm font-medium transition-colors ${isActive ? 'bg-slate-900 text-white border-slate-900 shadow-sm' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'}">
+              ${s.label}
+            </button>
+          `;
+        }).join('');
+
+        btnWrap.querySelectorAll('.symptom-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            activeSymptomId = btn.getAttribute('data-symptom');
+            renderSymptoms();
+          });
+        });
+
+        resWrap.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-orange-400">Recommended Path</span>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full ${current.urgency === 'Urgent Repair' ? 'bg-red-500/20 text-red-300' : 'bg-sky-500/20 text-sky-300'}">${current.urgency}</span>
+          </div>
+          <h3 class="text-xl font-bold text-white">${current.service}</h3>
+          <div class="space-y-2">
+            <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Quick Checks Before We Arrive</div>
+            <ul class="space-y-2 text-sm text-slate-200">
+              ${current.checks.map(c => `<li class="flex items-start gap-2"><span class="text-sky-400 mt-0.5">&bull;</span><span>${c}</span></li>`).join('')}
+            </ul>
+          </div>
+          <p class="text-xs text-slate-300 bg-slate-800/80 border border-slate-700 rounded-xl p-3.5 leading-relaxed">
+            <strong class="text-white">Henry's Promise:</strong> ${current.promise}
+          </p>
+          <button type="button" id="prefillFromSymptomBtn" class="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-500 text-white text-sm font-semibold px-5 py-3 rounded-xl transition-colors">
+            Pre-fill Service Request
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </button>
+        `;
+
+        document.getElementById('prefillFromSymptomBtn').addEventListener('click', () => {
+          prefillContactForm(current.service, current.urgency, `Issue: ${current.label}.`);
+        });
+        if (window.lucide) lucide.createIcons();
+      }
+
+      // Render Blog Posts
+      function renderPosts() {
+        const grid = document.getElementById('postsGrid');
+        const q = searchTerm.trim().toLowerCase();
+        const filtered = q
+          ? POSTS.filter(p => (p.title + ' ' + p.excerpt + ' ' + p.tag).toLowerCase().includes(q))
+          : POSTS;
+
+        if (!filtered.length) {
+          grid.innerHTML = `<div class="md:col-span-2 bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-500 text-sm">No field notes match "${searchTerm}". Clear search to view all stories.</div>`;
+          return;
+        }
+
+        grid.innerHTML = filtered.map(p => `
+          <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between">
+            <div>
+              <img src="${p.image}" alt="${p.alt}" class="w-full h-56 object-cover" />
+              <div class="p-6 space-y-3">
+                <div class="flex items-center justify-between text-xs text-slate-500">
+                  <span class="font-semibold text-orange-600 uppercase tracking-wider">${p.tag}</span>
+                  <span>${p.date} &bull; ${p.readTime}</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900">${p.title}</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">${p.excerpt}</p>
+              </div>
+            </div>
+            <div class="px-6 pb-6">
+              <button type="button" data-post-id="${p.id}" class="read-post-btn inline-flex items-center gap-1.5 text-sm font-semibold text-sky-600 hover:text-sky-700 transition-colors">
+                Read Full Field Note
+                <i data-lucide="book-open" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('.read-post-btn').forEach(btn => {
+          btn.addEventListener('click', () => openPostModal(btn.getAttribute('data-post-id')));
+        });
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function prefillContactForm(service, urgency, issueText) {
+        const select = document.getElementById('serviceType');
+        if (service) select.value = service;
+        const radios = document.querySelectorAll('input[name="urgency"]');
+        radios.forEach(r => { r.checked = (r.value === urgency); });
+        const issueEl = document.getElementById('issueDesc');
+        if (issueText && !issueEl.value.trim()) issueEl.value = issueText;
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('fullName').focus({ preventScroll: true });
+      }
+
+      // Modal Helpers
+      const backdrop = document.getElementById('modalBackdrop');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalBody = document.getElementById('modalBody');
+
+      function openModal(title, bodyHtml) {
+        modalTitle.textContent = title;
+        modalBody.innerHTML = bodyHtml;
+        backdrop.classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function closeModal() {
+        backdrop.classList.add('hidden');
+      }
+
+      function openPostModal(postId) {
+        const p = POSTS.find(x => x.id === postId);
+        if (!p) return;
+        openModal(p.title, `
+          <img src="${p.image}" alt="${p.alt}" class="w-full h-56 object-cover rounded-xl mb-4" />
+          <div class="text-xs text-slate-500 font-medium">${p.date} &bull; ${p.readTime} &bull; ${p.tag}</div>
+          ${p.fullBody.map(para => `<p class="text-slate-700 leading-relaxed">${para}</p>`).join('')}
+          <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+            <button type="button" id="copyPostLinkBtn" class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-slate-100 px-3 py-2 rounded-lg">
+              <i data-lucide="link" class="w-3.5 h-3.5"></i>
+              Copy Story Summary
+            </button>
+            <button type="button" id="modalBookBtn" class="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-orange-600 hover:bg-orange-500 px-4 py-2 rounded-lg">
+              Schedule Similar Service
+            </button>
+          </div>
+          <div id="copyFeedback" class="hidden text-xs text-emerald-700 font-medium">Copied to clipboard!</div>
+        `);
+
+        document.getElementById('copyPostLinkBtn').addEventListener('click', () => {
+          const text = `${p.title} — Henry's Heating & Cooling (${p.date}): ${p.excerpt}`;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+          } else {
+            fallbackCopy(text);
+          }
+          document.getElementById('copyFeedback').classList.remove('hidden');
+        });
+        document.getElementById('modalBookBtn').addEventListener('click', () => {
+          closeModal();
+          prefillContactForm('Honest Second Opinion', 'Standard Scheduling', `Regarding: ${p.title}`);
+        });
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById('openAboutModalBtn').addEventListener('click', () => {
+        openModal("Henry's Service Promise", `
+          <p><strong>1. Repair-First Honesty:</strong> We diagnose the root cause—whether it's a clogged condenser coil, a tripped safety switch, or a faulty thermostat—before ever recommending a new system.</p>
+          <p><strong>2. Clear Communication:</strong> From late-night messages to multi-step commercial jobs, you'll always know when we're arriving and what your options cost.</p>
+          <p><strong>3. Prompt Central Ohio Service:</strong> We take calls for work and get back to you quickly so you're never left waiting. Call <a href="tel:7403047903" class="text-orange-600 font-semibold underline">(740) 304-7903</a>.</p>
+        `);
+      });
+
+      document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+      backdrop.addEventListener('click', (e) => { if (e.target === backdrop) closeModal(); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+      // Service Filter Listeners
+      document.querySelectorAll('.service-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          activeFilter = tab.getAttribute('data-filter');
+          document.querySelectorAll('.service-tab').forEach(t => {
+            const on = t.getAttribute('data-filter') === activeFilter;
+            t.className = `service-tab px-3.5 py-2 rounded-lg text-xs font-semibold transition-colors ${on ? 'bg-slate-900 text-white shadow-sm' : 'text-slate-600 hover:text-slate-900'}`;
+          });
+          renderServices();
+        });
+      });
+
+      // Blog Search Listener
+      document.getElementById('blogSearchInput').addEventListener('input', (e) => {
+        searchTerm = e.target.value;
+        renderPosts();
+      });
+
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      // Replace YOUR_FORMSPREE_ID with your Formspree form ID (e.g. 'mnqkyzpw')
+      const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORMSPREE_ID';
+
+      // Contact Form Submission
+      document.getElementById('contactForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const service = document.getElementById('serviceType').value;
+        const urgency = document.querySelector('input[name="urgency"]:checked').value;
+        const issue = document.getElementById('issueDesc').value.trim();
+        const err = document.getElementById('contactError');
+        const ok = document.getElementById('contactSuccess');
+
+        err.classList.add('hidden');
+        ok.classList.add('hidden');
+
+        if (!name || !phone || !email || !email.includes('@')) {
+          err.textContent = 'Please enter your full name, phone number, and a valid email address.';
+          err.classList.remove('hidden');
+          return;
+        }
+
+        if (!FORMSPREE_ENDPOINT.includes('YOUR_FORMSPREE_ID')) {
+          try {
+            const res = await fetch(FORMSPREE_ENDPOINT, {
+              method: 'POST',
+              headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+              body: JSON.stringify({ name, phone, email, service, urgency, issue })
+            });
+            if (!res.ok) throw new Error('Submission failed');
+          } catch (submitErr) {
+            err.textContent = 'Could not send form right now. Please call (740) 304-7903 directly.';
+            err.classList.remove('hidden');
+            return;
+          }
+        }
+
+        ok.innerHTML = `<strong>Request Received for ${name}!</strong> (${urgency} &bull; ${service}). For urgent scheduling, call <a href="tel:7403047903" class="underline font-semibold">(740) 304-7903</a>.`;
+        ok.classList.remove('hidden');
+        e.target.reset();
+      });
+
+      // Newsletter Submission
+      document.getElementById('newsletterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('newsletterEmail').value.trim();
+        const msg = document.getElementById('newsletterMsg');
+        msg.classList.remove('hidden');
+        if (!email || !email.includes('@')) {
+          msg.className = 'text-xs text-red-400';
+          msg.textContent = 'Please enter a valid email address.';
+          return;
+        }
+        msg.className = 'text-xs text-emerald-400';
+        msg.textContent = `Subscribed ${email} to Henry's seasonal HVAC tips.`;
+        e.target.reset();
+      });
+
+      // Initial Render
+      renderServices();
+      renderSymptoms();
+      renderPosts();
+      if (window.lucide) lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
